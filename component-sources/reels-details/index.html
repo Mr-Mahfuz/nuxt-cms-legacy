@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Reels Details - Caching Works in 60 Seconds</title>
+    <!-- Tailwind CSS CDN with Plugins -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Plus Jakarta Sans Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Google Fonts: Plus Jakarta Sans for headlines, Inter for body -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Material Symbols Outlined -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "sans": ["M Saans 652", "sans-serif"]
+                    },
+                    colors: {
+                        brand: {
+                            black: '#121212',
+                            white: '#ffffff',
+                            gray: {
+                                50: 'FFFFFF',
+                                100: '#f3f3f4',
+                                200: '#eeeeee',
+                                300: '#e0e0e0',
+                                400: '#bdbdbd',
+                                500: '#9e9e9e',
+                                600: '#757575',
+                                700: '#616161',
+                                800: '#424242',
+                                900: '#212121',
+                            }
+                        }
+                    },
+                    borderRadius: {
+                        'pill': '24px',
+                        'large': '16px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style data-purpose="custom-layout">
+        @font-face {
+            font-family: "M Saans 456";
+            src: url("https://framerusercontent.com/assets/O2pA4vP7p4Qrg3oQR6WeRpl1OM.woff2");
+            font-weight: 456;
+        }
+
+        @font-face {
+            font-family: "M Saans 600";
+            src: url("https://framerusercontent.com/assets/1YZLFNNczonjGMOPQJDnjroyrag.woff2");
+            font-weight: 600;
+        }
+
+        @font-face {
+            font-family: "M Saans 652";
+            src: url("https://framerusercontent.com/assets/0U3BLcNbbf9edxKqK8RHjl1Eyn0.woff2");
+            font-weight: 652;
+        }
+
+        @font-face {
+            font-family: "M Saans Variable Light";
+            src: url("https://framerusercontent.com/assets/RSByxVOwP4oqD334rW0X8KlQXI.woff2");
+            font-weight: 300;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: "M Saans 652", sans-serif;
+
+        }
+
+        /* Architectural spacing between major sections */
+        .section-gap {
+            margin-bottom: 160px;
+        }
+
+        /* Custom Scrollbar for horizontal sliders */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased">
+    <!-- BEGIN: Navigation -->
+    <header class="fixed top-6 left-0 right-0 z-[100] flex justify-center px-4" data-purpose="main-navigation">
+        <nav
+            class="flex items-center justify-between w-full max-w-[730px] bg-gray-100/80 backdrop-blur-md rounded-full px-5 py-2.5 md:px-6 md:py-3 border border-black/5 shadow-sm relative">
+
+            <!-- Mobile Logo (Visible on mobile left) -->
+            <a href="../" class="flex items-center shrink-0 md:hidden">
+                <div class="w-16 h-8 overflow-hidden">
+                    <img src="/assets/LOGO%20_TEXT-DfdUvyby.png" alt="Rigg Technologies"
+                        class="w-full h-full object-contain">
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex items-center gap-10 lg:gap-14 w-full">
+
+                <a href="../" class="flex items-center shrink-0">
+                    <div class="w-20 h-11 overflow-hidden">
+                        <img src="/assets/LOGO%20_TEXT-DfdUvyby.png" alt="Rigg Technologies"
+                            class="w-full h-full object-contain">
+                    </div>
+                </a>
+
+                <a class="text-sm font-medium text-gray-700 hover:text-black transition-colors" href="../services/">
+                    Services
+                </a>
+
+                <a class="text-sm font-medium text-gray-700 hover:text-black transition-colors" href="../case-studies/">
+                    Work
+                </a>
+
+                <a class="text-sm font-medium text-gray-700 hover:text-black transition-colors" href="../products/">
+                    Products
+                </a>
+
+                <a class="text-sm font-medium text-gray-700 hover:text-black transition-colors" href="../contents/">
+                    Feed
+                </a>
+
+                <a href="../contact/"
+                    class="ml-auto px-4 py-2 bg-black text-white rounded-full text-sm font-medium hover:bg-gray-800 transition-all">
+                    Start a project
+                </a>
+
+            </div>
+
+            <!-- Mobile Menu Toggle Button (Right side on mobile) -->
+            <button id="mobile-menu-btn"
+                class="md:hidden text-gray-700 p-1 flex items-center justify-center rounded-lg hover:bg-black/5 transition"
+                type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                    </path>
+                </svg>
+            </button>
+
+            <!-- Mobile Dropdown Menu -->
+            <div id="mobile-menu"
+                class="hidden absolute top-full left-0 right-0 mt-3 bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-gray-100 p-4 flex-col gap-2 z-50"
+                role="dialog" aria-label="Navigation menu">
+                <a class="block px-4 py-3 text-sm font-medium text-gray-700 hover:text-black hover:bg-gray-50 rounded-xl transition-colors"
+                    href="../services/">Services</a>
+                <a class="block px-4 py-3 text-sm font-medium text-gray-700 hover:text-black hover:bg-gray-50 rounded-xl transition-colors"
+                    href="../case-studies/">Work</a>
+                <a class="block px-4 py-3 text-sm font-medium text-gray-700 hover:text-black hover:bg-gray-50 rounded-xl transition-colors"
+                    href="../products/">Products</a>
+                <a class="block px-4 py-3 text-sm font-medium text-gray-700 hover:text-black hover:bg-gray-50 rounded-xl transition-colors"
+                    href="../contents/">Feed</a>
+                <a href="../contact/"
+                    class="mt-2 block px-4 py-3 bg-black text-white text-sm font-semibold rounded-xl text-center hover:bg-gray-800 transition-all">Start
+                    a project</a>
+            </div>
+
+        </nav>
+    </header>
+    <!-- END: Navigation -->
+
+    <main class="pt-32">
+        <!-- BEGIN: Breadcrumbs -->
+        <div class="max-w-7xl mx-auto px-6 mb-8">
+            <nav class="flex items-center gap-2 text-sm text-brand-gray-500">
+                <span>Feed</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                    <path d="9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+                <span>Reels</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                    <path d="9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+                <span class="text-brand-black">How Caching Works in 60 Seconds</span>
+            </nav>
+        </div>
+        <!-- END: Breadcrumbs -->
+
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+            <!-- BEGIN: VideoSection -->
+            <div class="lg:col-span-8 space-y-12">
+                <!-- Video Player Mockup -->
+                <div class="relative h-[85vh] w-full overflow-hidden rounded-3xl bg-black">
+
+                    <!-- Blurred Background -->
+                    <video class="absolute inset-0 w-full h-full object-cover scale-110 blur-3xl opacity-40" autoplay
+                        loop muted playsinline>
+
+                        <source src="/assets/realss-demo-BQb5tK_e.mp4" type="video/mp4">
+
+                    </video>
+
+                    <!-- Dark Overlay -->
+                    <div class="absolute inset-0 bg-black/30"></div>
+
+                    <!-- Main 9:16 Video -->
+                    <div class="absolute inset-0 flex items-center justify-center">
+
+                        <div class="h-full max-h-[85vh] aspect-[9/16] overflow-hidden">
+
+                            <video class="w-full h-full object-cover" autoplay loop muted playsinline>
+
+                                <source src="/assets/realss-demo-BQb5tK_e.mp4" type="video/mp4">
+
+                            </video>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Right Side Actions -->
+                    <div class="absolute right-4 bottom-6 flex flex-col items-center gap-6 z-10 text-white">
+
+                        <!-- Profile -->
+                        <div class="relative">
+                            <img src="https://i.pravatar.cc/100"
+                                class="w-12 h-12 rounded-full border-2 border-white object-cover">
+
+                            <button
+                                class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-5 h-5 bg-blue-500 rounded-full flex items-center justify-center">
+
+                                <span class="material-symbols-outlined text-[14px]">
+                                    add
+                                </span>
+
+                            </button>
+                        </div>
+
+                        <!-- Like -->
+                        <button class="flex flex-col items-center gap-1">
+
+                            <span class="material-symbols-outlined text-[34px]">
+                                thumb_up
+                            </span>
+
+                            <span class="text-xs font-medium">
+                                2.4K
+                            </span>
+
+                        </button>
+
+                        <!-- Comment -->
+                        <button class="flex flex-col items-center gap-1">
+
+                            <span class="material-symbols-outlined text-[34px]">
+                                chat_bubble
+                            </span>
+
+                            <span class="text-xs font-medium">
+                                182
+                            </span>
+
+                        </button>
+
+                        <!-- Share -->
+                        <button class="flex flex-col items-center gap-1">
+
+                            <span class="material-symbols-outlined text-[34px]">
+                                share
+                            </span>
+
+                            <span class="text-xs font-medium">
+                                Share
+                            </span>
+
+                        </button>
+
+                        <!-- More -->
+                        <button class="flex flex-col items-center gap-1">
+
+                            <span class="material-symbols-outlined text-[34px]">
+                                more_horiz
+                            </span>
+
+                        </button>
+
+                    </div>
+
+                    <!-- Bottom Info -->
+                    <!-- <div class="absolute bottom-8 left-8 z-10 text-white">
+
+                        <span class="text-sm px-3 py-1 rounded-full bg-white/10 backdrop-blur-md">
+                            ERP
+                        </span>
+
+                        <h2 class="text-xl font-bold mt-4">
+                            Distributor Commission Platform
+                        </h2>
+
+                        <p class="text-white/70 mt-2 max-w-md">
+                            Manage dealer commissions, reward points and gift redemption workflows.
+                        </p>
+
+                    </div> -->
+
+                </div>
+                <!-- Video Description & Meta -->
+                <div class="space-y-8" data-purpose="video-details">
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-brand-gray-100 rounded-pill text-sm font-medium">System Design</span>
+                        <span class="px-4 py-2 bg-brand-gray-100 rounded-pill text-sm font-medium">Performance</span>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl font-extrabold leading-tight tracking-tight">How Caching Works in 60
+                        Seconds</h1>
+                    <p class="text-xl text-brand-gray-600 leading-relaxed max-w-2xl">
+                        A quick visual explanation of caching and how it improves performance and reduces load.
+                    </p>
+                    <div class="flex items-center justify-between border-b border-brand-gray-100 pb-8">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 bg-brand-gray-200 rounded-full overflow-hidden">
+                                <img alt="Sayeed Mahmud"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9q26CI9r496XAfibCjIb_XUWoDp-9p8LA-wgDlGSHC-IOcpFQYRZ1P1HgDik5YcmURZzm97vIsWmwPUk6hAZN-w07WGVkbAPwuxlmayxhQHaB_9TrCJN7mALTGMZRnyIRvvigv3Dt0iwZQMPA5sC8IHLvI4lIiVVl8MYScLWjuBcFjb1RPfkS_K02jbXqCV6KwpvfItugJnS8Mlu5YIqATHcvQA7Fj4kcEadOOuPKqdlfUarcr6PkpA" />
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Sayeed Mahmud</h4>
+                                <p class="text-brand-gray-500 text-sm font-medium">Founder &amp; Engineering Lead</p>
+                            </div>
+                            <button
+                                class="ml-4 px-6 py-2 border border-brand-black rounded-pill font-bold text-sm hover:bg-brand-black hover:text-white transition-all">Follow</button>
+                        </div>
+                        <div class="hidden md:flex items-center gap-8 text-brand-gray-500 text-sm font-medium">
+                            <span class="flex items-center gap-2"><svg class="w-5 h-5" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round"
+                                        stroke-linejoin="round" stroke-width="2"></path>
+                                    <path
+                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                                        stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                                </svg> 24.8K views</span>
+                            <span class="flex items-center gap-2"><svg class="w-5 h-5" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path
+                                        d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                                        stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                                </svg> Jul 12, 2024</span>
+                            <span class="flex items-center gap-2"><svg class="w-5 h-5" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round"
+                                        stroke-linejoin="round" stroke-width="2"></path>
+                                </svg> 1 min</span>
+                        </div>
+                    </div>
+                    <!-- Interaction Toolbar -->
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <button
+                            class="flex items-center justify-center gap-3 py-4 border border-brand-gray-100 rounded-2xl hover:bg-brand-gray-50 transition-all font-semibold">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2"></path>
+                            </svg> Save
+                        </button>
+                        <button
+                            class="flex items-center justify-center gap-3 py-4 border border-brand-gray-100 rounded-2xl hover:bg-brand-gray-50 transition-all font-semibold">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path d="M4 6h16M4 10h16M4 14h16M4 18h16" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2"></path>
+                            </svg> Add to playlist
+                        </button>
+                        <button
+                            class="flex items-center justify-center gap-3 py-4 border border-brand-gray-100 rounded-2xl hover:bg-brand-gray-50 transition-all font-semibold">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                            </svg> Download
+                        </button>
+                        <button
+                            class="flex items-center justify-center gap-3 py-4 border border-brand-gray-100 rounded-2xl hover:bg-brand-gray-50 transition-all font-semibold">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path
+                                    d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                            </svg> Share
+                        </button>
+                    </div>
+                </div>
+                <!-- BEGIN: LearningsCard -->
+                <div class="bg-brand-gray-50 p-10 rounded-3xl space-y-6" data-purpose="learnings-card">
+                    <h3 class="text-2xl font-extrabold tracking-tight">What you'll learn</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-4">
+                            <span
+                                class="mt-1 flex-shrink-0 w-6 h-6 border-2 border-brand-black rounded-md flex items-center justify-center">
+                                <svg class="w-4 h-4 text-brand-black" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="3"></path>
+                                </svg>
+                            </span>
+                            <span class="text-lg font-medium">What is cache</span>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span
+                                class="mt-1 flex-shrink-0 w-6 h-6 border-2 border-brand-black rounded-md flex items-center justify-center">
+                                <svg class="w-4 h-4 text-brand-black" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="3"></path>
+                                </svg>
+                            </span>
+                            <span class="text-lg font-medium">How it works</span>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span
+                                class="mt-1 flex-shrink-0 w-6 h-6 border-2 border-brand-black rounded-md flex items-center justify-center">
+                                <svg class="w-4 h-4 text-brand-black" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="3"></path>
+                                </svg>
+                            </span>
+                            <span class="text-lg font-medium">Where it fits in the system</span>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span
+                                class="mt-1 flex-shrink-0 w-6 h-6 border-2 border-brand-black rounded-md flex items-center justify-center">
+                                <svg class="w-4 h-4 text-brand-black" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="3"></path>
+                                </svg>
+                            </span>
+                            <span class="text-lg font-medium">Key benefits</span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- END: LearningsCard -->
+            </div>
+            <!-- END: VideoSection -->
+
+            <!-- BEGIN: SidePanel -->
+            <aside class="lg:col-span-4 space-y-12">
+                <!-- Up Next Section -->
+                <section class="space-y-6" data-purpose="up-next">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-xl font-bold">Up next</h3>
+                        <div class="flex items-center gap-3">
+                            <span class="text-sm font-semibold text-brand-gray-500">Autoplay</span>
+                            <button class="w-12 h-6 bg-brand-black rounded-full relative">
+                                <div class="absolute right-1 top-1 w-4 h-4 bg-white rounded-full"></div>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <!-- Playlist Items -->
+                        <div class="group cursor-pointer">
+                            <div class="relative aspect-video rounded-2xl overflow-hidden bg-brand-black mb-3">
+                                <img alt="Video"
+                                    class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuArv92hP5FI1HcnudUhQ9PJpPIoNyvEr2P81yj0Fw3rqet0F9TwgvtCIXk1FWWUA6Jnuu7gXFNF-NTeaXxAOnQ9dCS5xaFbY1aFzAKtpaGRzEShkzR4u9Jr1IfQgF82AscN9lqRQvlgxSENNpGkHIehBuszMEzUsDj3NPQ7E27xXgWBsr-PDEggSuqVnww0rIAlqZvMW4jSO-n1Y1GwfLBBwhveNRMxbvJT9JiP5-KSk52tMiwFHxrruQ" />
+                                <span
+                                    class="absolute bottom-3 right-3 px-2 py-1 bg-black/60 backdrop-blur text-[10px] font-bold text-white rounded">1:00</span>
+                            </div>
+                            <h4 class="font-bold leading-snug group-hover:underline">Database Indexing in 60 Seconds
+                            </h4>
+                            <p class="text-brand-gray-500 text-sm mt-1 font-medium">18.2K views</p>
+                        </div>
+                        <div class="group cursor-pointer">
+                            <div class="relative aspect-video rounded-2xl overflow-hidden bg-brand-black mb-3">
+                                <img alt="Video"
+                                    class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdKakShPK7L0hEQHKrTgcxDVgaaVuwUv_ezLO4wPZJFe3keX9scJaxywoRy82D2FJFFkuzh8vmpEenmd6eM4YC5Oxc_9XNgrq2_xxkdgvOhPUhT3rPejchoo7mis6cTHdTarriuV-P56XzkzS6amnDR2SAa3Gq3Pjfz5wK2qLlNzHrVGIIV8K2sciuGe9Tj3dvJqA-70VehG6rwgzMuEoAWebHy__UKfBgY5LlrGfMKtttfRoRiyWhcg" />
+                                <span
+                                    class="absolute bottom-3 right-3 px-2 py-1 bg-black/60 backdrop-blur text-[10px] font-bold text-white rounded">1:00</span>
+                            </div>
+                            <h4 class="font-bold leading-snug group-hover:underline">Rate Limiting Explained in 60
+                                Seconds</h4>
+                            <p class="text-brand-gray-500 text-sm mt-1 font-medium">15.7K views</p>
+                        </div>
+                        <div class="group cursor-pointer">
+                            <div class="relative aspect-video rounded-2xl overflow-hidden bg-brand-black mb-3">
+                                <img alt="Video"
+                                    class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoSIqehsSr_r_dPVijr8p3ScoVLBAwjuwPsHmCj_wsAaXE7gGMLsEz3K9wcTUvMgknX_ONFFKxVnHo8YTFgqtK8jFygJj_XFjh1g31cUPc6NejNFK0Fv7Gse_ZJSzw-KARZv5WchuceXxJksZF_GBRSzE57fC3rrRtZXhqjhw2jqP0zsAuKzoGuGesd8Mi15gnsYd3ninqsPuPZB3i7MzeH2Ssw_3Bc0qAmAnD6NWqaordVbHY8Uqogg" />
+                                <span
+                                    class="absolute bottom-3 right-3 px-2 py-1 bg-black/60 backdrop-blur text-[10px] font-bold text-white rounded">1:00</span>
+                            </div>
+                            <h4 class="font-bold leading-snug group-hover:underline">Load Balancing in 60 Seconds</h4>
+                            <p class="text-brand-gray-500 text-sm mt-1 font-medium">22.1K views</p>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full py-4 text-brand-black font-bold flex items-center justify-center gap-2 hover:bg-brand-gray-50 rounded-2xl transition-all">
+                        View all reels <span class="text-xl">→</span>
+                    </button>
+                </section>
+                <!-- Playlist Picker -->
+                <section class="p-8 border border-brand-gray-100 rounded-3xl space-y-6"
+                    data-purpose="playlist-selection">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-lg font-bold">Playlist</h3>
+                        <button class="text-brand-black text-sm font-bold flex items-center gap-1">+ New
+                            playlist</button>
+                    </div>
+                    <div class="space-y-4">
+                        <label class="flex items-center gap-4 cursor-pointer">
+                            <input checked=""
+                                class="w-5 h-5 rounded border-brand-gray-300 text-brand-black focus:ring-brand-black"
+                                type="checkbox" />
+                            <span class="font-semibold text-brand-gray-700">System Design Basics</span>
+                        </label>
+                        <label class="flex items-center gap-4 cursor-pointer">
+                            <input class="w-5 h-5 rounded border-brand-gray-300 text-brand-black focus:ring-brand-black"
+                                type="checkbox" />
+                            <span class="font-semibold text-brand-gray-700">Backend Fundamentals</span>
+                        </label>
+                        <label class="flex items-center gap-4 cursor-pointer">
+                            <input class="w-5 h-5 rounded border-brand-gray-300 text-brand-black focus:ring-brand-black"
+                                type="checkbox" />
+                            <span class="font-semibold text-brand-gray-700">Performance Optimization</span>
+                        </label>
+                    </div>
+                    <button
+                        class="w-full text-center text-sm font-bold text-brand-gray-800 border-t border-brand-gray-100 pt-6">View
+                        my playlists →</button>
+                </section>
+                <!-- Share Section -->
+                <section class="space-y-6" data-purpose="share-reel">
+                    <h3 class="text-xl font-bold">Share this reel</h3>
+                    <div class="grid grid-cols-2 gap-3">
+                        <button
+                            class="flex items-center gap-3 px-4 py-3 border border-brand-gray-100 rounded-xl hover:bg-brand-gray-50 transition-all text-sm font-bold">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path
+                                    d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                            </svg> Copy link
+                        </button>
+                        <button
+                            class="flex items-center gap-3 px-4 py-3 border border-brand-gray-100 rounded-xl hover:bg-brand-gray-50 transition-all text-sm font-bold">
+                            <svg class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.84 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z">
+                                </path>
+                            </svg> Twitter
+                        </button>
+                        <button
+                            class="flex items-center gap-3 px-4 py-3 border border-brand-gray-100 rounded-xl hover:bg-brand-gray-50 transition-all text-sm font-bold">
+                            <svg class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.454C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z">
+                                </path>
+                            </svg> LinkedIn
+                        </button>
+                        <button
+                            class="flex items-center gap-3 px-4 py-3 border border-brand-gray-100 rounded-xl hover:bg-brand-gray-50 transition-all text-sm font-bold">
+                            <svg class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z">
+                                </path>
+                            </svg> Facebook
+                        </button>
+                    </div>
+                </section>
+            </aside>
+            <!-- END: SidePanel -->
+        </div>
+
+        <!-- BEGIN: MoreTopics -->
+        <section class="max-w-7xl mx-auto px-6 section-gap mt-32">
+            <div class="flex items-center justify-between mb-10">
+                <h2 class="text-3xl font-extrabold tracking-tight">More from this topic</h2>
+                <div class="flex gap-4">
+                    <button id="topic-prev-btn"
+                        class="p-3 border border-brand-gray-100 rounded-full hover:bg-brand-gray-50 transition-all">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                            </path>
+                        </svg>
+                    </button>
+                    <button id="topic-next-btn"
+                        class="p-3 border border-brand-gray-100 rounded-full hover:bg-brand-gray-50 transition-all">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div id="topic-scroll-container" class="flex gap-8 overflow-x-auto hide-scrollbar pb-8 scroll-smooth">
+                <!-- Topic Card 1 -->
+                <div class="min-w-[300px] group cursor-pointer">
+                    <div class="relative aspect-video rounded-3xl overflow-hidden bg-brand-gray-100 mb-6">
+                        <img alt="Topic" class="w-full h-full object-cover grayscale"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbS7a5wVtwWTdpP6HDC641MoW-L7p6HjavN4fCuvjGZeydabPBmI7sQEadFsHWRk5Vu6-FnM32wFDsPlro9zQuowpVLclFtqwdgLcfWLcjgTI_LKwdo1HjD9NE8-gfK8TF-vyhfNRfHRlVCkS0HKY8IGbZCycs7jk3Js-fZ2mFHWIoaXQBFcIRfS2mP1h7WdFjiQrLXQvROcMCXTQ2uookP7ruTjPl7EX7aYHThBrEBzSRurmSsLQc5w" />
+                        <div class="absolute inset-0 bg-brand-black/20 group-hover:bg-brand-black/0 transition-all">
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">Caching Best Practices</h4>
+                    <p class="text-brand-gray-500 text-sm font-semibold uppercase tracking-wider">8 min read</p>
+                </div>
+                <!-- Topic Card 2 -->
+                <div class="min-w-[300px] group cursor-pointer">
+                    <div class="relative aspect-video rounded-3xl overflow-hidden bg-brand-gray-100 mb-6">
+                        <img alt="Topic" class="w-full h-full object-cover grayscale"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9gl1Tixy8V7sZGp6WjWTr-fImh5epz1MhAZfZTZRh4Gsfk3TEcpWTlX5J3N30WlhmiNKIjNr76EeLRWFLFyA4-efJtxAosOfiY6nK8r2tgn6gpjClJv7djchPOzDnXRm8k-OXz4keR0tKVBzhE1U4y5trULznDc2J6cUiZTuymCmSGGAK90Uxii5ExWJL9KBsf63QsXBbrY111Xavs4rsDpc39Oa40pLjfI90ykF88rUIkgU9sxiS-A" />
+                        <div class="absolute inset-0 bg-brand-black/20 group-hover:bg-brand-black/0 transition-all">
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">Cache Eviction Strategies</h4>
+                    <p class="text-brand-gray-500 text-sm font-semibold uppercase tracking-wider">6 min read</p>
+                </div>
+                <!-- Topic Card 3 -->
+                <div class="min-w-[300px] group cursor-pointer">
+                    <div class="relative aspect-video rounded-3xl overflow-hidden bg-brand-gray-100 mb-6">
+                        <img alt="Topic" class="w-full h-full object-cover grayscale"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdsj7VENy9GiW73JCWpwLmzQyfGjWWX-GkAiVuJKs91fkukPpVzZ8AyWXlRh__28dq_gibhIUgI_Usho_oLSY56VopLaWzjFz_TnIkADMNhGXud4bxzlFo44aWfS9cPZo-wQ8NEnj1y52dylA83cTnyK92xZ8V4k6pYMHwpwnAd-bYqR0yBquRLXOmoCS-5FRVw7eyiNeUT7De0ZaNrNLQErzrc162QbtgA1r1tPnd8AHF4uM4UUhbfg" />
+                        <div class="absolute inset-0 bg-brand-black/20 group-hover:bg-brand-black/0 transition-all">
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">Redis vs Memcached</h4>
+                    <p class="text-brand-gray-500 text-sm font-semibold uppercase tracking-wider">7 min read</p>
+                </div>
+                <!-- Topic Card 4 -->
+                <div class="min-w-[300px] group cursor-pointer">
+                    <div class="relative aspect-video rounded-3xl overflow-hidden bg-brand-gray-100 mb-6">
+                        <img alt="Topic" class="w-full h-full object-cover grayscale"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY5ffFNyz_vfE8jOpNU8uYh94szTYEdPmQfaqSrIEk4xqw0EGM7m0YJyNiDlUJhrkYcj4dr23_DofTXQoxXC5zN5_JpfoSGeP-fOT5z7IDg74IxO05dU25ZIK0QESRufzjmbdGLWOF_jMqPsUsFi-NyVg-JuUKrDuHUvDziMji65vJR3Tp8vL8QEvxIr3WmEszaEDJ_92Tb8NrDuEnI9K3YxNxhmcLg-2XeRCjX04txiIsHVIJ25y46w" />
+                        <div class="absolute inset-0 bg-brand-black/20 group-hover:bg-brand-black/0 transition-all">
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">CDN vs Cache</h4>
+                    <p class="text-brand-gray-500 text-sm font-semibold uppercase tracking-wider">5 min read</p>
+                </div>
+
+                <!-- Topic Card 5 -->
+                <div class="min-w-[300px] group cursor-pointer">
+                    <div class="relative aspect-video rounded-3xl overflow-hidden bg-brand-gray-100 mb-6">
+                        <img alt="Topic" class="w-full h-full object-cover grayscale"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY5ffFNyz_vfE8jOpNU8uYh94szTYEdPmQfaqSrIEk4xqw0EGM7m0YJyNiDlUJhrkYcj4dr23_DofTXQoxXC5zN5_JpfoSGeP-fOT5z7IDg74IxO05dU25ZIK0QESRufzjmbdGLWOF_jMqPsUsFi-NyVg-JuUKrDuHUvDziMji65vJR3Tp8vL8QEvxIr3WmEszaEDJ_92Tb8NrDuEnI9K3YxNxhmcLg-2XeRCjX04txiIsHVIJ25y46w" />
+                        <div class="absolute inset-0 bg-brand-black/20 group-hover:bg-brand-black/0 transition-all">
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">Cache Invalidation Strategies</h4>
+                    <p class="text-brand-gray-500 text-sm font-semibold uppercase tracking-wider">6 min read</p>
+                </div>
+            </div>
+        </section>
+        <!-- END: MoreTopics -->
+
+
+    </main>
+
+
+    <!-- BEGIN: Final CTA Section -->
+    <section class="py-24 bg-white overflow-hidden relative z-20 rounded-b-[35px]" data-purpose="final-cta">
+
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-4xl mx-auto mb-16">
+                <h2 class="text-5xl md:text-6xl font-extrabold tracking-tight text-black mb-8">
+                    Ready to solve the problem your current software keeps avoiding? </h2>
+                <p class="text-lg md:text-xl text-gray-500 mb-12 max-w-2xl mx-auto">
+                    Partner with Rigg Technologies to design, build and improve software that moves your business
+                    forward.
+                </p>
+                <div class="flex flex-row items-center justify-center gap-2 mb-24">
+                    <a href="../case-studies/" class="w-auto">
+                        <button
+                            class="px-4 py-2 bg-black text-white rounded-full font-bold hover:bg-gray-800 transition-all shadow-lg active:scale-95 text-sm sm:text-base">
+                            View our work
+                        </button>
+                    </a>
+                    <a href="../contact/" class="w-auto">
+                        <button
+                            class="px-4 py-2 bg-white border border-gray-200 text-black rounded-full font-bold hover:bg-gray-50 transition-all flex items-center justify-center group text-sm sm:text-base">
+                            Start a project
+                            <span
+                                class="material-symbols-outlined ml-1 text-sm sm:text-base group-hover:translate-x-1 transition-transform">
+                                arrow_forward
+                            </span>
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BEGIN: Footer Section -->
+    <footer class="bg-[#0A0A0A] text-[#9A9A9A] py-32 relative z-10 -mt-[60px]" data-purpose="main-footer">
+
+        <div class="container mx-auto px-6">
+
+            <div class="grid grid-cols-1 lg:grid-cols-[1.4fr_2fr] gap-20">
+
+                <!-- Left -->
+
+                <div class="flex flex-col justify-between">
+
+                    <div>
+
+                        <a href="#" class="flex items-center gap-4 group mb-8">
+
+                            <img src="data:image/png;base64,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" alt="Rigg Technologies"
+                                class="w-45 h-12 object-cover transition-transform duration-300 group-hover:scale-105">
+                        </a>
+
+                        <div>
+
+                            <h3 class="text-white text-xl font-semibold">
+                                Rigg Technologies
+                            </h3>
+
+                            <p class="text-sm text-zinc-500">
+                                Engineering digital products
+                            </p>
+
+                        </div>
+
+
+                        <p class="max-w-md leading-8 text-[15px] text-zinc-400">
+
+                            We partner with startups and enterprises to design,
+                            build, and scale software products that create lasting value.
+
+                        </p>
+
+                    </div>
+
+                    <!-- Social Icons -->
+
+                    <div class="mt-8 md:mt-12">
+
+                        <h5 class="text-xs uppercase tracking-[0.2em] text-white mb-4 md:mb-5">
+                            Follow us
+                        </h5>
+
+                        <div class="flex items-center gap-3 sm:gap-4">
+
+                            <a href="https://www.linkedin.com/company/rigg-technologies/" target="_blank"
+                                rel="noopener noreferrer"
+                                class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-[#18181B] hover:bg-[#222] transition flex items-center justify-center">
+                                <i class="fa-brands fa-linkedin-in text-white text-sm md:text-base"></i>
+                            </a>
+
+                            <a href="https://www.facebook.com/share/1HckeMWpwq/" target="_blank"
+                                rel="noopener noreferrer"
+                                class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-[#18181B] hover:bg-[#222] transition flex items-center justify-center">
+                                <i class="fa-brands fa-facebook-f text-white text-sm md:text-base"></i>
+                            </a>
+
+                            <a href="https://www.instagram.com/riggtechs" target="_blank" rel="noopener noreferrer"
+                                class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-[#18181B] hover:bg-[#222] transition flex items-center justify-center">
+                                <i class="fa-brands fa-instagram text-white text-sm md:text-base"></i>
+                            </a>
+
+                            <a href="https://x.com/riggtechs" target="_blank" rel="noopener noreferrer"
+                                class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-[#18181B] hover:bg-[#222] transition flex items-center justify-center">
+                                <i class="fa-brands fa-x-twitter text-white text-sm md:text-base"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Right -->
+
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-14">
+
+                    <!-- Services -->
+                    <div>
+
+                        <h5 class="text-xs uppercase tracking-[0.2em] text-white mb-7">
+                            Services
+                        </h5>
+
+                        <ul class="space-y-4">
+
+                            <li>
+                                <a href="../service-details/custom-software-development/"
+                                    class="hover:text-white transition">
+                                    Custom Software
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../service-details/saas-product-development/"
+                                    class="hover:text-white transition">
+                                    SaaS Products
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../service-details/web-mobile-applications/"
+                                    class="hover:text-white transition">
+                                    Web & Mobile Apps
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../service-details/ai-data-automation/" class="hover:text-white transition">
+                                    AI & Automation
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../service-details/erp-business-automation/"
+                                    class="hover:text-white transition">
+                                    ERP & Business Automation
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../service-details/system-integration/" class="hover:text-white transition">
+                                    System Integration
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- Company -->
+
+                    <div>
+
+                        <h5 class="text-xs uppercase tracking-[0.2em] text-white mb-7">
+                            Company
+                        </h5>
+
+                        <ul class="space-y-4">
+
+                            <li>
+                                <a href="../about/" class="hover:text-white transition">
+                                    About
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../case-studies/" class="hover:text-white transition">
+                                    Case Studies
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../contents/" class="hover:text-white transition">
+                                    Feed
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../career/" class="hover:text-white transition">
+                                    Careers
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../testimonials/" class="hover:text-white transition">
+                                    Testimonials
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../techstack/" class="hover:text-white transition">
+                                    Tech Stack
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- Contact -->
+
+                    <div>
+
+                        <h5 class="text-xs uppercase tracking-[0.2em] text-white mb-7">
+                            Contact
+                        </h5>
+
+                        <div class="space-y-5">
+
+                            <p>
+                                hello@riggtechs.com
+                            </p>
+
+                            <p>
+                                Dhaka & Rajshahi
+                                <br>
+                                Bangladesh
+                            </p>
+
+                            <a href="../contact/" class="inline-flex items-center gap-2 text-white font-medium">
+
+                                Book a call
+
+                                <span>↗</span>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+
+            <div class="mt-24 pt-8 border-t border-white/10">
+
+                <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+
+                    <p class="text-sm text-zinc-500">
+
+                        © 2026 Rigg Technologies. All rights reserved.
+
+                    </p>
+
+                    <div class="flex items-center gap-8">
+
+                        <a href="#" class="text-sm hover:text-white transition">
+                            Privacy Policy
+                        </a>
+
+                        <a href="#" class="text-sm hover:text-white transition">
+                            Terms & Conditions
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- 2nd Page Scripts -->
+    <script>
+        // Mobile Menu Toggle
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const isOpen = mobileMenu.classList.contains('flex');
+                    if (isOpen) {
+                        mobileMenu.classList.remove('flex');
+                        mobileMenu.classList.add('hidden');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                    } else {
+                        mobileMenu.classList.remove('hidden');
+                        mobileMenu.classList.add('flex');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+                    }
+                });
+
+                // Outside click behavior
+                document.addEventListener('click', (e) => {
+                    if (!mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+                        mobileMenu.classList.remove('flex');
+                        mobileMenu.classList.add('hidden');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                    }
+                });
+
+                // Escape key behavior
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && mobileMenu.classList.contains('flex')) {
+                        mobileMenu.classList.remove('flex');
+                        mobileMenu.classList.add('hidden');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                        mobileMenuBtn.focus();
+                    }
+                });
+            }
+        });
+    </script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+
+    <!-- more topic button  -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.getElementById('topic-scroll-container');
+            const prevBtn = document.getElementById('topic-prev-btn');
+            const nextBtn = document.getElementById('topic-next-btn');
+
+            if (container && prevBtn && nextBtn) {
+                prevBtn.addEventListener('click', () => {
+                    container.scrollBy({ left: -330, behavior: 'smooth' });
+                });
+
+                nextBtn.addEventListener('click', () => {
+                    container.scrollBy({ left: 330, behavior: 'smooth' });
+                });
+            }
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "custom-software-development",
+    "title": "Custom Software Development",
+    "desc": "Purpose-built software engineered around your workflows, users and growth plans\u2014not forced into a generic product."
+  },
+  {
+    "slug": "erp-business-automation",
+    "title": "ERP & Business Automation",
+    "desc": "Connected operational systems that replace spreadsheets, repeated entry and fragmented departmental processes."
+  },
+  {
+    "slug": "saas-product-development",
+    "title": "SaaS Product Development",
+    "desc": "End-to-end product engineering for founders and companies building subscription software for global markets."
+  },
+  {
+    "slug": "ai-data-automation",
+    "title": "AI, Data & Automation",
+    "desc": "Practical AI systems that work with your documents, data and existing software to reduce effort and improve decisions."
+  },
+  {
+    "slug": "web-mobile-applications",
+    "title": "Web & Mobile Applications",
+    "desc": "Fast, intuitive digital products for customers, employees, communities and field teams across every screen."
+  },
+  {
+    "slug": "dedicated-development-teams",
+    "title": "Dedicated Development Teams",
+    "desc": "A managed offshore engineering team that works as a dependable extension of your product or technology organization."
+  },
+  {
+    "slug": "system-integration",
+    "title": "System Integration & API Development",
+    "desc": "Reliable connections between your software, partners, devices and data sources\u2014without repeated manual transfer."
+  },
+  {
+    "slug": "software-modernization",
+    "title": "Software Modernization",
+    "desc": "Improve aging applications incrementally so they become safer, faster and easier to change\u2014without unnecessary disruption."
+  },
+  {
+    "slug": "cloud-devops",
+    "title": "Cloud & DevOps",
+    "desc": "Repeatable infrastructure and deployment practices that make software easier to release, monitor and recover."
+  },
+  {
+    "slug": "managed-software-support",
+    "title": "Managed Software Support",
+    "desc": "Ongoing engineering and operational support that keeps critical applications stable, secure and improving."
+  },
+  {
+    "slug": "hardware-iot-integration",
+    "title": "Hardware & IoT Integration",
+    "desc": "Software that connects business applications with sensors, smart cards, scales, gates, kiosks and industrial devices."
+  },
+  {
+    "slug": "media-intelligence",
+    "title": "Media Intelligence & Monitoring",
+    "desc": "Collect, classify and search news, video and public web content to surface relevant signals at scale."
+  },
+  {
+    "slug": "enterprise-search",
+    "title": "Enterprise Search & Knowledge Systems",
+    "desc": "A secure search layer across documents, databases and internal knowledge\u2014enhanced with grounded AI answers."
+  },
+  {
+    "slug": "reporting-automation",
+    "title": "Reporting & Document Automation",
+    "desc": "Automated reports, spreadsheets, PDFs and business documents generated directly from reliable system data."
+  },
+  {
+    "slug": "ecommerce-platforms",
+    "title": "Ecommerce & Marketplace Platforms",
+    "desc": "Custom digital commerce systems connected to inventory, payments, fulfillment and business operations."
+  },
+  {
+    "slug": "real-time-systems",
+    "title": "Real-Time & Communication Systems",
+    "desc": "Responsive platforms for messaging, notifications, live status and event-driven collaboration."
+  }
+]

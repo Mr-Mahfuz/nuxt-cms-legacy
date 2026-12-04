@@ -1,0 +1,28 @@
+# Rigg Technologies
+
+> Engineering digital products, SaaS platforms, enterprise AI solutions, and IoT hardware.
+
+Rigg Technologies is a software engineering agency based in Bangladesh (Dhaka & Rajshahi). We partner with startups and enterprises to design, build, and scale custom software systems that deliver measurable business impact.
+
+## Core Services
+- **Custom Software Development:** Enterprise-grade software tailored to complex business workflows.
+- **SaaS Products:** Scalable multi-tenant SaaS architecture and commercialization.
+- **Web & Mobile Apps:** High-performance web applications built with Vue 3, React, Spring Boot, and Node.js.
+- **AI & Automation:** Custom AI agents, LLM integration, and automated workflow engines.
+- **ERP & Business Automation:** End-to-end process management and custom internal tools.
+- **IoT & Hardware Integration:** Smart embedded systems, custom keypads, kiosks, and display controllers.
+
+## Featured Case Studies
+- **Top of Mind (Media Analytics & AI Platform):** Unified fragmented media data using ClickHouse and Vue 3. Reduced TV-planning analysis cycles from 1 week to just hours, replacing 200-300 MB Excel workbooks with an AI-assisted planning dashboard.
+- **Popular Diagnostic Centre (Smart Queue Management System):** Engineered an integrated IoT hardware and software queue system featuring touchscreen token kiosks, doctor room calling keypads, live LED/TV displays, and automated audio announcements to streamline hospital patient flow.
+
+## Core Tech Stack
+- **Frontend:** Vue 3, React, Tailwind CSS, JavaScript
+- **Backend:** Java Spring Boot, Node.js / Express, PHP
+- **Databases & Data Engines:** MySQL, ClickHouse (OLAP), PostgreSQL
+- **Hardware & Protocol:** IoT Embedded Firmware, WebSockets, Serial Communication
+
+## Contact & Location
+- **Website:** https://riggtechs.com
+- **Email:** hello@riggtechs.com
+- **Locations:** Dhaka & Rajshahi, Bangladesh

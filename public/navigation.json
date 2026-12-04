@@ -1,0 +1,12 @@
+﻿{
+  "links": [
+    { "label": "Services", "url": "/services" },
+    { "label": "Work", "url": "/case-studies" },
+    { "label": "Products", "url": "/products" },
+    { "label": "Feed", "url": "/contents" }
+  ],
+  "cta": {
+    "label": "Start a project",
+    "url": "/contact"
+  }
+}

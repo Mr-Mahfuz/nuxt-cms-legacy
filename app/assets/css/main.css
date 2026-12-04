@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: "M Saans 456";
+    src: url("https://framerusercontent.com/assets/O2pA4vP7p4Qrg3oQR6WeRpl1OM.woff2");
+    font-weight: 456;
+}
+
+@font-face {
+    font-family: "M Saans 600";
+    src: url("https://framerusercontent.com/assets/1YZLFNNczonjGMOPQJDnjroyrag.woff2");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "M Saans 652";
+    src: url("https://framerusercontent.com/assets/0U3BLcNbbf9edxKqK8RHjl1Eyn0.woff2");
+    font-weight: 652;
+}
+
+@font-face {
+    font-family: "M Saans Variable Light";
+    src: url("https://framerusercontent.com/assets/RSByxVOwP4oqD334rW0X8KlQXI.woff2");
+    font-weight: 300;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: "M Saans 652", sans-serif;
+    @apply bg-surface font-body-md text-on-surface;
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.bg-pattern {
+    background-color: #FFFFFF;
+    background-image: radial-gradient(#e5e7eb 0.5px, transparent 0.5px);
+    background-size: 24px 24px;
+}
+
+.service-card-hover:hover {
+    transform: translateY(-2px);
+    background-color: #ffffff;
+    box-shadow: 0 4px 20px -5px rgba(0, 0, 0, 0.05);
+}
+
+.active-filter {
+    background-color: #000000;
+    color: #ffffff;
+}

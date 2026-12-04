@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact | StudioPrecise</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Material Symbols -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#e5e2e1",
+                        "tertiary-fixed-dim": "#cac6c4",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-container": "#eeeeee",
+                        "outline": "#747878",
+                        "surface-bright": "#FFFFFF",
+                        "surface": "#FFFFFF",
+                        "on-tertiary-fixed": "#1c1b1a",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "on-secondary-fixed-variant": "#464747",
+                        "surface-subtle": "#FFFFFF",
+                        "primary": "#000000",
+                        "background": "#FFFFFF",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "tertiary": "#000000",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-surface-variant": "#444748",
+                        "surface-tint": "#5f5e5e",
+                        "outline-variant": "#c4c7c7",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-tertiary-container": "#868381",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#646464",
+                        "surface-container-low": "#f3f3f4",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#e3e2e2",
+                        "on-primary-container": "#858383",
+                        "inverse-primary": "#c8c6c5",
+                        "tertiary-fixed": "#e6e1df",
+                        "secondary": "#5e5e5e",
+                        "surface-dim": "#dadada",
+                        "inverse-surface": "#2f3131",
+                        "on-primary": "#ffffff",
+                        "border-low": "#E5E5E5",
+                        "error": "#ba1a1a",
+                        "text-muted": "#717171",
+                        "tertiary-container": "#1c1b1a",
+                        "on-tertiary-fixed-variant": "#484645",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e2e2e2",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#e3e2e2",
+                        "on-primary-fixed-variant": "#474646",
+                        "primary-container": "#1c1b1b",
+                        "secondary-fixed-dim": "#c7c6c6",
+                        "on-background": "#1a1c1c",
+                        "primary-fixed-dim": "#c8c6c5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "stack-lg": "32px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px",
+                        "container-max": "1440px",
+                        "stack-xs": "4px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "sans": ["M Saans 652", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        @font-face {
+            font-family: "M Saans 456";
+            src: url("https://framerusercontent.com/assets/O2pA4vP7p4Qrg3oQR6WeRpl1OM.woff2");
+            font-weight: 456;
+        }
+
+        @font-face {
+            font-family: "M Saans 600";
+            src: url("https://framerusercontent.com/assets/1YZLFNNczonjGMOPQJDnjroyrag.woff2");
+            font-weight: 600;
+        }
+
+        @font-face {
+            font-family: "M Saans 652";
+            src: url("https://framerusercontent.com/assets/0U3BLcNbbf9edxKqK8RHjl1Eyn0.woff2");
+            font-weight: 652;
+        }
+
+        @font-face {
+            font-family: "M Saans Variable Light";
+            src: url("https://framerusercontent.com/assets/RSByxVOwP4oqD334rW0X8KlQXI.woff2");
+            font-weight: 300;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: "M Saans 652", sans-serif;
+
+        }
+
+        .glass-warm {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .soft-shadow {
+            box-shadow: 0 10px 40px -15px rgba(0, 0, 0, 0.05);
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+    <!-- BEGIN: Navigation -->
+    <header class="fixed top-6 left-0 right-0 z-[100] flex justify-center px-4" data-purpose="main-navigation">
+        <nav
+            class="flex items-center justify-between w-full max-w-[730px] bg-gray-100/80 backdrop-blur-md rounded-full px-5 py-2.5 md:px-6 md:py-3 border border-black/5 shadow-sm relative">
+
+            <!-- Mobile Logo (Visible on mobile left) -->
+            <a href="../" class="flex items-center shrink-0 md:hidden">
+                <div class="w-16 h-8 overflow-hidden">
+                    <img src="/assets/LOGO%20_TEXT-DfdUvyby.png" alt="Rigg Technologies"
+                        class="w-full h-full object-contain">
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex items-center gap-10 lg:gap-14 w-full">
+
+                <a href="../" class="flex items-center shrink-0">
+                    <div class="w-20 h-11 overflow-hidden">
+                        <img src="/assets/LOGO%20_TEXT-DfdUvyby.png" alt="Rigg Technologies"
+                            class="w-full h-full object-contain">
+                    </div>
+                </a>
+
+                <a class="text-sm font-medium text-gray-700 hover:text-black transition-colors" href="../services/">
+                    Services
+                </a>
+
+                <a class="text-sm font-medium text-gray-700 hover:text-black transition-colors" href="../case-studies/">
+                    Work
+                </a>
+
+                <a class="text-sm font-medium text-gray-700 hover:text-black transition-colors" href="../products/">
+                    Products
+                </a>
+
+                <a class="text-sm font-medium text-gray-700 hover:text-black transition-colors" href="../contents/">
+                    Feed
+                </a>
+
+                <a href="../contact/"
+                    class="ml-auto px-4 py-2 bg-black text-white rounded-full text-sm font-medium hover:bg-gray-800 transition-all">
+                    Start a project
+                </a>
+
+            </div>
+
+            <!-- Mobile Menu Toggle Button (Right side on mobile) -->
+            <button id="mobile-menu-btn"
+                class="md:hidden text-gray-700 p-1 flex items-center justify-center rounded-lg hover:bg-black/5 transition"
+                type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                    </path>
+                </svg>
+            </button>
+
+            <!-- Mobile Dropdown Menu -->
+            <div id="mobile-menu"
+                class="hidden absolute top-full left-0 right-0 mt-3 bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-gray-100 p-4 flex-col gap-2 z-50"
+                role="dialog" aria-label="Navigation menu">
+                <a class="block px-4 py-3 text-sm font-medium text-gray-700 hover:text-black hover:bg-gray-50 rounded-xl transition-colors"
+                    href="../services/">Services</a>
+                <a class="block px-4 py-3 text-sm font-medium text-gray-700 hover:text-black hover:bg-gray-50 rounded-xl transition-colors"
+                    href="../case-studies/">Work</a>
+                <a class="block px-4 py-3 text-sm font-medium text-gray-700 hover:text-black hover:bg-gray-50 rounded-xl transition-colors"
+                    href="../products/">Products</a>
+                <a class="block px-4 py-3 text-sm font-medium text-gray-700 hover:text-black hover:bg-gray-50 rounded-xl transition-colors"
+                    href="../contents/">Feed</a>
+                <a href="../contact/"
+                    class="mt-2 block px-4 py-3 bg-black text-white text-sm font-semibold rounded-xl text-center hover:bg-gray-800 transition-all">Start
+                    a project</a>
+            </div>
+
+        </nav>
+    </header>
+    <!-- END: Navigation -->
+
+    <main class="pt-40 pb-32 relative overflow-hidden">
+
+        <!-- Decorative Floating Plane Card with Dashed Line connected to Form -->
+        <div
+            class="hidden lg:block absolute pointer-events-none z-10 w-full max-w-7xl left-1/2 -translate-x-1/2 top-32 h-[500px]">
+
+            <!-- Floating Paper Plane Badge (Positioned at top-left of the form) -->
+            <div
+                class="absolute left-[12%] top-[275px] -rotate-6 shadow-xl rounded-2xl p-5 bg-slate-100 text-indigo-600 border border-slate-200">
+                <svg class="w-8 h-8 rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                </svg>
+            </div>
+
+            <!-- SVG Dashed Line Wrapper (Top & Left দিয়ে পজিশন এবং Width & Height দিয়ে সাইজ টিউন করুন) -->
+            <div class="absolute left-[16%] top-[350px] w-[260px] h-[120px] pointer-events-none">
+                <svg class="w-full h-full text-indigo-300/80 overflow-visible" viewBox="0 0 100 100"
+                    preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M 0 0 C 10 80, 70 50, 100 100" stroke="currentColor" stroke-width="2.5"
+                        stroke-dasharray="6 6" stroke-linecap="round" />
+                </svg>
+            </div>
+
+        </div>
+
+        <!-- Hero -->
+        <section class="max-w-5xl mx-auto px-6 text-center mb-28 relative z-20">
+
+            <span
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black/[0.04] text-sm font-medium text-gray-700 mb-8">
+                ✦ We're here to help
+            </span>
+
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight text-slate-900 leading-[1.05] mb-8">
+                Let's build something
+                <br>
+                great together.
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-lg text-slate-500 leading-8">
+                Whether you're launching a startup, redesigning an existing product,
+                or building internal software — we'd love to hear what you're working on.
+            </p>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section class="max-w-7xl mx-auto px-6 relative z-20">
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+                <!-- Left Content -->
+                <div class="lg:col-span-4 space-y-8">
+
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-500 mb-4">
+                            Contact
+                        </p>
+
+                        <h2 class="text-4xl font-bold text-slate-900 leading-tight mb-6">
+                            We'd love to hear from you.
+                        </h2>
+
+                        <p class="text-slate-500 leading-8">
+                            Share your idea, challenge, or vision.
+                            We usually respond within 24 hours.
+                        </p>
+                    </div>
+
+                    <div class="space-y-5">
+                        <!-- Email -->
+                        <div
+                            class="bg-white rounded-2xl border border-gray-100/80 p-6 shadow-sm flex items-start gap-4">
+                            <div
+                                class="p-3 bg-purple-50 text-purple-600 rounded-xl shrink-0 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-xl">mail</span>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400 mb-1">Email</p>
+                                <p class="font-semibold text-slate-900 text-sm">hello@riggtechs.com</p>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div
+                            class="bg-white rounded-2xl border border-gray-100/80 p-6 shadow-sm flex items-start gap-4">
+                            <div
+                                class="p-3 bg-emerald-50 text-emerald-600 rounded-xl shrink-0 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-xl">call</span>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400 mb-1">Phone</p>
+                                <p class="font-semibold text-slate-900 text-sm">+880 1745-863454</p>
+                            </div>
+                        </div>
+
+                        <!-- Office Hours -->
+                        <div
+                            class="bg-white rounded-2xl border border-gray-100/80 p-6 shadow-sm flex items-start gap-4">
+                            <div
+                                class="p-3 bg-amber-50 text-amber-600 rounded-xl shrink-0 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-xl">schedule</span>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400 mb-1">Office Hours</p>
+                                <p class="font-semibold text-slate-900 text-sm">
+                                    Saturday — Thursday<br>
+                                    10:00 AM — 8:00 PM
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Privacy / Security -->
+                        <div
+                            class="bg-white rounded-2xl border border-gray-100/80 p-6 shadow-sm flex items-start gap-4">
+                            <div
+                                class="p-3 bg-blue-50 text-blue-600 rounded-xl shrink-0 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-xl">verified_user</span>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400 mb-1">Your ideas are safe</p>
+                                <p class="font-semibold text-slate-900 text-sm">
+                                    We respect your privacy.<br>
+                                    No spam, ever.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Form -->
+                <div class="lg:col-span-8">
+
+                    <div
+                        class="bg-white border border-gray-100 rounded-[28px] p-8 md:p-12 shadow-[0_20px_60px_rgba(0,0,0,0.03)]">
+
+                        <form id="contactForm" class="space-y-8">
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-700 mb-3">
+                                        First Name
+                                    </label>
+                                    <input type="text" placeholder="John" id="firstName"
+                                        class="w-full rounded-xl border border-gray-100 bg-slate-50/50 px-5 py-4 text-sm focus:bg-white focus:ring-2 focus:ring-black/10 focus:border-black transition">
+                                </div>
+
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-700 mb-3">
+                                        Last Name
+                                    </label>
+                                    <input type="text" placeholder="Doe" id="lastName"
+                                        class="w-full rounded-xl border border-gray-100 bg-slate-50/50 px-5 py-4 text-sm focus:bg-white focus:ring-2 focus:ring-black/10 focus:border-black transition">
+                                </div>
+
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-3">
+                                    Email Address
+                                </label>
+                                <input type="email" placeholder="john@company.com" id="email"
+                                    class="w-full rounded-xl border border-gray-100 bg-slate-50/50 px-5 py-4 text-sm focus:bg-white focus:ring-2 focus:ring-black/10 focus:border-black transition">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-3">
+                                    Company
+                                </label>
+                                <input type="text" placeholder="Your company" id="company"
+                                    class="w-full rounded-xl border border-gray-100 bg-slate-50/50 px-5 py-4 text-sm focus:bg-white focus:ring-2 focus:ring-black/10 focus:border-black transition">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-3">
+                                    Tell us about your project
+                                </label>
+                                <textarea rows="6" placeholder="Describe your idea..." id="message"
+                                    class="w-full rounded-xl border border-gray-100 bg-slate-50/50 px-5 py-4 text-sm resize-none focus:bg-white focus:ring-2 focus:ring-black/10 focus:border-black transition"></textarea>
+                            </div>
+
+                            <!-- Button & Privacy Note Wrapper -->
+                            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-5">
+
+                                <button type="submit"
+                                    class="w-full sm:w-auto px-10 py-4 bg-black text-white rounded-full font-semibold text-sm hover:scale-[1.02] transition shrink-0 shadow-md">
+                                    Send inquiry
+                                </button>
+
+                                <p class="flex items-center gap-1.5 text-xs text-indigo-900/60 font-medium">
+                                    <span class="material-symbols-outlined text-base text-indigo-500">lock</span>
+                                    <span>We'll never share your information.</span>
+                                </p>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Visit Us Section -->
+    <section class="max-w-7xl mx-auto px-6 py-28">
+
+        <div class="text-center mb-16">
+
+            <span class="text-sm uppercase tracking-[0.2em] text-gray-400">
+                Visit us
+            </span>
+
+            <h2 class="mt-4 text-4xl font-bold text-slate-900">
+                Prefer an in-person conversation?
+            </h2>
+
+            <p class="mt-4 max-w-2xl mx-auto text-slate-500 leading-8">
+                Drop by our office, schedule a meeting, or simply say hello.
+                We'd love to meet you.
+            </p>
+
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+
+            <!-- Dhaka Office -->
+
+            <div class="group">
+
+                <div class="aspect-video rounded-[24px] overflow-hidden mb-6 relative">
+
+                    <img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBD8zu37SloFFGDEJ0qhkuRrExZmGXeV6uq4OSwCCpfyA10_OyBwZsPx9wgNPIC-vDydjVyLorPzQ39Vll3D9XoVLcyv2ihs7Py-hXAV1PMGaTaMoImyvoYzGOnx8dlK-42oxjPLVcIIF1J45kLDGOA3roKe9-EsFnvvZpsCZD72oAfxGVJPsXHZeXt9FS2FJR-T844-DXa2tyuV9CC1dbBiHwPKNcqbhgKd6RaKz9PycvxKfYvMGM9oQ"
+                        alt="Dhaka Office" />
+
+                    <div class="absolute inset-0 bg-gradient-to-t from-surface/80 to-transparent"></div>
+
+                </div>
+
+                <div class="flex items-start gap-4">
+
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-white flex items-center justify-center text-primary soft-shadow">
+
+                        <span class="material-symbols-outlined">
+                            location_on
+                        </span>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-headline-sm text-headline-sm mb-1">
+                            Dhaka
+                        </h3>
+
+                        <p class="text-on-surface-variant/70 leading-relaxed">
+                            18/5, Ring Road, 4th floor ( Opposite of Shahbuddin Plaza), Adabor, Mohammadpur, Dhaka 1207
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Rajshahi Office -->
+
+            <div class="group">
+
+                <div class="aspect-video rounded-[24px] overflow-hidden mb-6 relative">
+
+                    <img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBSwfg1WEQ8kacWXerMuaRs09crGHx3X9bV--9b7PYVQs8LuFqitBzV0wSgGMblxAzQViaa8YJlmO2qXpKHcI2UwRCXcVejXUQnd5q9Vf_eHjWqnjKm6FDBhNXkhtxgF6ZP5O63v4w7abur9yIdbnOu5b01RMwY8SOgNYMlEMvHxJZT9LlMvjV7HipDslnymFQXe86seJhFHM-QSgrGqdAoQCKGzRV-wSqAcLD1qNIpMi0l9STpJCnng"
+                        alt="Rajshahi Office" />
+
+                    <div class="absolute inset-0 bg-gradient-to-t from-surface/80 to-transparent"></div>
+
+                </div>
+
+                <div class="flex items-start gap-4">
+
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-white flex items-center justify-center text-primary soft-shadow">
+
+                        <span class="material-symbols-outlined">
+                            apartment
+                        </span>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-headline-sm text-headline-sm mb-1">
+                            Rajshahi
+                        </h3>
+
+                        <p class="text-on-surface-variant/70 leading-relaxed">
+                            Ground floor, 150/1, Uttar Nawdapara, Shahmakhdum, Rajshahi - 6203
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BEGIN: Footer Section -->
+    <footer class="bg-[#0A0A0A] text-[#9A9A9A] py-32 relative z-10 -mt-[60px]" data-purpose="main-footer">
+
+        <div class="container mx-auto px-6">
+
+            <div class="grid grid-cols-1 lg:grid-cols-[1.4fr_2fr] gap-20">
+
+                <!-- Left -->
+
+                <div class="flex flex-col justify-between">
+
+                    <div>
+
+                        <a href="../" class="flex items-center gap-4 group mb-8">
+
+                            <img src="data:image/png;base64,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" alt="Rigg Technologies"
+                                class="w-45 h-12 object-cover transition-transform duration-300 group-hover:scale-105">
+                        </a>
+
+                        <div>
+
+                            <h3 class="text-white text-xl font-semibold">
+                                Rigg Technologies
+                            </h3>
+
+                            <p class="text-sm text-zinc-500">
+                                Engineering digital products
+                            </p>
+
+                        </div>
+
+
+                        <p class="max-w-md leading-8 text-[15px] text-zinc-400">
+
+                            We partner with startups and enterprises to design,
+                            build, and scale software products that create lasting value.
+
+                        </p>
+
+                    </div>
+
+                    <!-- Social Icons -->
+
+                    <div class="mt-8 md:mt-12">
+
+                        <h5 class="text-xs uppercase tracking-[0.2em] text-white mb-4 md:mb-5">
+                            Follow us
+                        </h5>
+
+                        <div class="flex items-center gap-3 sm:gap-4">
+
+                            <a href="https://www.linkedin.com/company/rigg-technologies/" target="_blank"
+                                rel="noopener noreferrer"
+                                class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-[#18181B] hover:bg-[#222] transition flex items-center justify-center">
+                                <i class="fa-brands fa-linkedin-in text-white text-sm md:text-base"></i>
+                            </a>
+
+                            <a href="https://www.facebook.com/share/1HckeMWpwq/" target="_blank"
+                                rel="noopener noreferrer"
+                                class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-[#18181B] hover:bg-[#222] transition flex items-center justify-center">
+                                <i class="fa-brands fa-facebook-f text-white text-sm md:text-base"></i>
+                            </a>
+
+                            <a href="https://www.instagram.com/riggtechs" target="_blank" rel="noopener noreferrer"
+                                class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-[#18181B] hover:bg-[#222] transition flex items-center justify-center">
+                                <i class="fa-brands fa-instagram text-white text-sm md:text-base"></i>
+                            </a>
+
+                            <a href="https://x.com/riggtechs" target="_blank" rel="noopener noreferrer"
+                                class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-[#18181B] hover:bg-[#222] transition flex items-center justify-center">
+                                <i class="fa-brands fa-x-twitter text-white text-sm md:text-base"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Right -->
+
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-14">
+
+                    <!-- Services -->
+                    <div>
+
+                        <h5 class="text-xs uppercase tracking-[0.2em] text-white mb-7">
+                            Services
+                        </h5>
+
+                        <ul class="space-y-4">
+
+                            <li>
+                                <a href="../service-details/custom-software-development/"
+                                    class="hover:text-white transition">
+                                    Custom Software
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../service-details/saas-product-development/"
+                                    class="hover:text-white transition">
+                                    SaaS Products
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../service-details/web-mobile-applications/"
+                                    class="hover:text-white transition">
+                                    Web & Mobile Apps
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../service-details/ai-data-automation/" class="hover:text-white transition">
+                                    AI & Automation
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../service-details/erp-business-automation/"
+                                    class="hover:text-white transition">
+                                    ERP & Business Automation
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../service-details/system-integration/" class="hover:text-white transition">
+                                    System Integration
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- Company -->
+
+                    <div>
+
+                        <h5 class="text-xs uppercase tracking-[0.2em] text-white mb-7">
+                            Company
+                        </h5>
+
+                        <ul class="space-y-4">
+
+                            <li>
+                                <a href="../about/" class="hover:text-white transition">
+                                    About
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../case-studies/" class="hover:text-white transition">
+                                    Case Studies
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../contents/" class="hover:text-white transition">
+                                    Feed
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../career/" class="hover:text-white transition">
+                                    Careers
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../testimonials/" class="hover:text-white transition">
+                                    Testimonials
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../techstack/" class="hover:text-white transition">
+                                    Tech Stack
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- Contact -->
+
+                    <div>
+
+                        <h5 class="text-xs uppercase tracking-[0.2em] text-white mb-7">
+                            Contact
+                        </h5>
+
+                        <div class="space-y-5">
+
+                            <p>
+                                hello@riggtechs.com
+                            </p>
+
+                            <p>
+                                Dhaka & Rajshahi
+                                <br>
+                                Bangladesh
+                            </p>
+
+                            <a href="https://wa.me/8801745863454" target="_blank"
+                                class="inline-flex items-center gap-2 text-white font-medium">
+                                Book a call
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+
+            <div class="mt-24 pt-8 border-t border-white/10">
+
+                <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+
+                    <p class="text-sm text-zinc-500">
+
+                        © 2026 Rigg Technologies. All rights reserved.
+
+                    </p>
+
+                    <div class="flex items-center gap-8">
+
+                        <a href="#" class="text-sm hover:text-white transition">
+                            Privacy Policy
+                        </a>
+
+                        <a href="#" class="text-sm hover:text-white transition">
+                            Terms & Conditions
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- BEGIN: navbar script -->
+    <script>
+        // Mobile Menu Toggle
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const isOpen = mobileMenu.classList.contains('flex');
+                    if (isOpen) {
+                        mobileMenu.classList.remove('flex');
+                        mobileMenu.classList.add('hidden');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                    } else {
+                        mobileMenu.classList.remove('hidden');
+                        mobileMenu.classList.add('flex');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+                    }
+                });
+
+                // Outside click behavior
+                document.addEventListener('click', (e) => {
+                    if (!mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+                        mobileMenu.classList.remove('flex');
+                        mobileMenu.classList.add('hidden');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                    }
+                });
+
+                // Escape key behavior
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && mobileMenu.classList.contains('flex')) {
+                        mobileMenu.classList.remove('flex');
+                        mobileMenu.classList.add('hidden');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                        mobileMenuBtn.focus();
+                    }
+                });
+            }
+        });
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+    <!-- END: navbar script -->
+
+    <script>
+        // Soft entrance animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '20px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            const animElements = document.querySelectorAll('section > div, form, .group');
+            animElements.forEach(el => {
+                el.classList.add('transition-all', 'duration-1000', 'ease-out', 'opacity-0', 'translate-y-10');
+                observer.observe(el);
+            });
+        });
+
+        // Form interaction feedback
+        const inputs = document.querySelectorAll('input, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.classList.add('scale-[1.01]');
+                input.parentElement.style.transition = 'transform 0.3s ease';
+            });
+            input.addEventListener('blur', () => {
+                input.parentElement.classList.remove('scale-[1.01]');
+            });
+        });
+    </script>
+
+    <script>
+        const form = document.getElementById("contactForm");
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const firstName = document.getElementById("firstName").value.trim();
+            const lastName = document.getElementById("lastName").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const company = document.getElementById("company").value.trim() || "N/A";
+            const message = document.getElementById("message").value.trim();
+
+            const whatsappNumber = "8801745863454";
+
+            // Metadata
+            const currentDate = new Date().toLocaleDateString('en-US', {
+                year: 'numeric',
+                month: 'short',
+                day: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+
+            // Enterprise Structured Layout
+            const text = ` *NEW INQUIRY*
+━━━━━━━━━━━━━━━━━━━
+
+*CLIENT DETAILS*
+• *Name:* ${firstName} ${lastName}
+• *Email:* ${email}
+• *Company:* ${company}
+
+*PROJECT OVERVIEW*
+${message}
+
+━━━━━━━━━━━━━━━━━━━
+*Submitted:* ${currentDate}
+*Source:* Web Contact Form`;
+
+            const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+            window.open(url, "_blank");
+        });
+    </script>
+</body>
+
+</html>

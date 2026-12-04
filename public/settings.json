@@ -1,0 +1,7 @@
+﻿{
+  "seo": {
+    "title": "My Awesome Site",
+    "description": "This is a great website built with Nuxt.",
+    "ogImage": "/assets/images/og-default.jpg"
+  }
+}
